@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="calculadora.js"></script>
+</head>
+<body>
+  <main class="container">
+
+    <a href="home.html">⟵ Voltar para a página inicial</a>
+    <h1>Calculadora de IMC</h1>
+
+    <section class="inputs">
+      <label for="peso">Peso (kg):</label>
+      <input type="number" id="peso" placeholder="Ex: 70" step="0.01" />
+
+      <label for="altura">Altura (m):</label>
+      <input type="number" id="altura" placeholder="Ex: 1.75" step="0.01" />
+    </section>
+
+    <section class="botoes">
+      <button onclick="calcularICM()">Calcular</button>
+      <button onclick="reiniciar()">Refazer</button>
+      <button onclick="compartilharResultado()">Compartilhar</button>
+    </section>
+
+    <section class="resultados">
+      <p id="IMC" aria-label="Resultado do IMC"></p>
+
+      <div id="resultadoVisual" class="resultado-box" aria-live="polite"></div>
+
+      <div id="containerBarra">
+        <div id="barraProgresso"></div>
+      </div>
+
+      <img id="avatar" src="" alt="Avatar de estado de saúde" class="avatar avatar-retangular">
+    </section>
+
+    <section class="tabela-imc">
+      <h2>Tabela de Referência</h2>
+      <p>A tabela abaixo é voltada para adultos. Para um diagnóstico preciso, procure um profissional de saúde.</p>
+
+      <img src="tabelaIMC-1-otimizada.png" alt="Tabela IMC" style="max-width: 100%; height: auto; border: 1px solid #ccc; border-radius: 8px;" />
+
+      <div style="margin-top: 1rem;">
+        <a href="tabelaIMC.pdf" download class="botao-download">📄 Baixar Tabela em PDF</a>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

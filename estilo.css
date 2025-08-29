@@ -1,0 +1,256 @@
+/* 🌐 Reset e fonte base */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* 📦 Container central */
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+/* 🧠 Títulos e textos */
+h1, h2, h3, h4 {
+  color: #05668d;
+  margin-bottom: 0.5rem;
+}
+
+a {
+  color: #028090;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ✍️ Inputs e labels */
+.inputs label, .inputs input {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+label {
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+input:focus, button:focus {
+  outline: 2px solid #05668d;
+  outline-offset: 2px;
+}
+
+/* 🔘 Botões */
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+button {
+  flex: 1;
+  min-width: 120px;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #2c7970;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #21867a;
+}
+
+/* 📊 Resultados */
+.resultados {
+  margin-bottom: 2rem;
+}
+
+.resultado-box {
+  padding: 1rem;
+  margin-top: 1rem;
+  border-radius: 8px;
+  text-align: left;
+  color: white;
+}
+
+#containerBarra {
+  width: 100%;
+  background-color: #ddd;
+  border-radius: 10px;
+  height: 25px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+#barraProgresso {
+  height: 100%;
+  width: 0;
+  background: gray;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+/* 🧍 Avatares */
+.avatar {
+  width: 150px;
+  margin: 1rem auto 0;
+  display: none;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.avatar-visible {
+  display: block;
+}
+
+.categoria {
+  font-size: 1.5em;
+  font-weight: bold;
+  text-align: center;
+  color: black;
+}
+
+.comentario {
+  margin-top: 0.5em;
+  font-style: italic;
+  line-height: 1.6;
+  padding: 0.5em 0;
+  color: black;
+  font-weight: bolder;
+}
+
+.comentario a{
+url(https://aps.saude.gov.br/ape/prevencao-e-promocao/auto-cuidado)    color: #ffffff;
+    font-weight: 600;
+    text-decoration: underline;
+    transition: color 0.3s;
+}
+
+.comentario a:hover{
+    color: #8a7832;
+}
+
+.comentario a:visited{
+    color: #3a345c;
+}
+
+/* 📥 Botão de download */
+.botao-download {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background-color: #2a9d8f;
+  color: rgb(47, 131, 59);
+  text-decoration:underline
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.avatar-retangular {
+  width: 300px;
+  height: 180px; /* altura proporcional para formato retângulo */
+  object-fit: cover;
+  border-radius: 12px; /* pode deixar arredondado se quiser, ou 0 para cantos retos */
+  border: 2px solid #ccc;
+  margin-top: 1rem;
+}
+
+.botao-download:hover {
+  background-color: #21867a;
+}
+
+/* ➗ Estilização de fração */
+.fraction-container {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+.fraction {
+  display: inline-block;
+  text-align: center;
+  font-size: 1.4rem;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.fraction .top {
+  border-bottom: 2px solid #000;
+  padding-bottom: 0.2rem;
+}
+
+.fraction .bottom {
+  padding-top: 0.2rem;
+}
+
+/* 📱 Responsividade */
+@media (max-width: 480px) {
+  .botoes {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .avatar {
+    width: 100px;
+  }
+}
+
+/* 🌙 Modo escuro automático */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #1e1e1e;
+    color: #eee;
+  }
+
+  .container {
+    background-color: #2c2c2c;
+    box-shadow: 0 0 15px rgba(255,255,255,0.05);
+  }
+
+  input, button {
+    background-color: #3a3a3a;
+    color: #eee;
+    border: 1px solid #666;
+  }
+
+  .botao-download {
+    background-color: #00b4d8;
+  }
+
+  .botao-download:hover {
+    background-color: #0096c7;
+  }
+
+  #containerBarra {
+    background-color: #555;
+  }
+}
